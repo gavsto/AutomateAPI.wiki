@@ -1,5 +1,5 @@
 ## Basic Usage
-For a full command list, run Get-Help Get-AutomateComputer -Full
+For a full command list, run `Get-Help Get-AutomateComputer -Full`
 
 When running any of these commands, to better view the information do something like `Get-AutomateComputer -ComputerId 1 | Out-Gridview` or assign to a variable, or export to CSV etc.
 
