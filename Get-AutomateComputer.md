@@ -12,6 +12,7 @@ For a full command list, run Get-Help Get-AutomateComputer -Full
 ## Basic Searches
 
 **Multiple conditions can be added to suit whatever you need**
+
 `Get-AutomateComputer -OperatingSystem "Windows 7"` <-- Gets all Windows 7 Computers
 
 `Get-AutomateComputer -OperatingSystem "Windows 7" -Online $True` <-- Gets all Windows 7 Computers that are online
