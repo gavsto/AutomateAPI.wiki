@@ -5,6 +5,7 @@
 
 ## Then Autofix (start with Restart service)
 `Get-AutomateComputer -Online $False | Get-AutomateControlStatus | Start-AutofixAgent -AutofixRestartAgent`
+
 `Get-AutomateComputer -Online $False | Get-AutomateControlStatus | Start-AutofixAgent -AutofixReinstallAgent`
 
 ## What does this do?
