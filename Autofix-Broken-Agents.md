@@ -1,0 +1,17 @@
+**Warning - Some of the commands below can Impact your agents so proceed with care**
+
+## Start with this
+```Get-AutomateComputer -Online $False | Get-AutomateControlStatus``` which will give you a list of Computers that are online in Control and Offline in Automate
+
+## Then Autofix (start with Restart service)
+`Get-AutomateComputer -Online $False | Get-AutomateControlStatus | Start-AutofixAgent -AutofixRestartAgent`
+`Get-AutomateComputer -Online $False | Get-AutomateControlStatus | Start-AutofixAgent -AutofixReinstallAgent`
+
+## What does this do?
+In basic terms it gets a list of computers, checks their status versus the equivalent status in control, then initialises commands using https://github.com/LabtechConsulting/LabTech-Powershell-Module to either restart services or reinstall an agent. It then returns an object of the results.
+
+## What if I want to miss a few agents
+In the commands above you will be prompted for each agent it finds and you can press y or n to process them
+
+## What if I want to run them all and not get prompted?
+Add `-Confirm:$false` to the parameters on Start-AutofixAgent
