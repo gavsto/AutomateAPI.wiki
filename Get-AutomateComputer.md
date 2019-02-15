@@ -44,7 +44,7 @@ To see a full list of parameters that are usable, do `Get-AutomateComputer | Get
 
 A custom condition to build searches that can be used to search for specific things. Supported operators are '=', 'eq', '>', '>=', '<', '<=', 'and', 'or', '()', 'like', 'contains', 'in', 'not'.
 
-The 'not' operator is only used with 'in', 'like', or 'contains'. The '=' and 'eq' operator are the same. String values can be surrounded with either single or double quotes. IE "(RemoteAgentLastContact <= 2019-12-18T00:50:19.575Z)"
+The 'not' operator is only used with 'in', 'like', or 'contains'. The '=' and 'eq' operator are the same. String values can be surrounded with single quotes. IE "(RemoteAgentLastContact <= 2019-12-18T00:50:19.575Z)"
 
 Boolean values are specified as 'true' or 'false'. Parenthesis can be used to control the order of operations and group conditions.
 
