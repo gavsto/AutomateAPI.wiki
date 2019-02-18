@@ -1,7 +1,7 @@
 **Warning - Some of the commands below can Impact your agents so proceed with care**
 
 ## Start with this
-```Get-AutomateComputer -Online $False | Compare-AutomateControlStatus``` which will give you a list of Computers that are online in Control and Offline in Automate
+```Get-AutomateComputer -Online $False | Compare-AutomateControlStatus``` which will give you a list of Computers that are online in Control and Offline in Automate. You can also run ```Compare-AutomateControlStatus``` on its own which will check all machines in Automate. If you want to return every session comparison between Automate and Control, you can do $Object = Compare-AutomateControlStatus -AllResults
 
 ## Then Autofix (start with Restart service)
 `Get-AutomateComputer -Online $False | Compare-AutomateControlStatus | Repair-AutomateAgent -AutofixRestartService`
