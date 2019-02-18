@@ -15,10 +15,15 @@ In basic terms it gets a list of computers, checks their status versus the equiv
 
 ## What Actions do I have?
 Available at present are Update, Restart, ReInstall and Check.
+
 Check runs: `(new-object Net.WebClient).DownloadString('http://bit.ly/LTPoSh') | iex; Get-LTServiceInfo`
+
 Update runs: `(new-object Net.WebClient).DownloadString('http://bit.ly/LTPoSh') | iex; Update-LTService`
+
 Restart runs: `(new-object Net.WebClient).DownloadString('http://bit.ly/LTPoSh') | iex; Restart-LTService`
+
 Reinstall runs: `(new-object Net.WebClient).DownloadString('http://bit.ly/LTPoSh') | iex; ReInstall-LTService`
+
 
 
 ## What if I want to miss a few agents
