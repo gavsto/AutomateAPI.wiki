@@ -1,0 +1,2 @@
+## 1.0.9
+Increased the timeouts on the Repair-AutomateAgent commands, previously set to 60 seconds for a number of items, I have increased the limits for reinstall to 10 minutes, restart service to two minutes and update service to 10 minutes.
