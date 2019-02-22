@@ -6,7 +6,10 @@
 ## Then Autofix (start with Restart service)
 `Get-AutomateComputer -Online $False | Compare-AutomateControlStatus | Repair-AutomateAgent -Action Restart `
 
-Then try Reinstall Service...
+## If that doesn't work, try an agent update
+`Get-AutomateComputer -Online $False | Compare-AutomateControlStatus | Repair-AutomateAgent -Action Update `
+
+If it is still broken, do a reinstall
 
 `Get-AutomateComputer -Online $False | Compare-AutomateControlStatus | Repair-AutomateAgent -Action Reinstall `
 
