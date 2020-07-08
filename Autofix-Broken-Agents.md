@@ -1,5 +1,7 @@
 **Warning - Some of the commands below can Impact your agents so proceed with care**
 
+**Please note - to run these tasks successfully your agents need to be able to see the LTPoSH module at https://raw.githubusercontent.com/LabtechConsulting/LabTech-Powershell-Module/master/LabTech.psm1 - if you have problems you may need to whitelist this URL**
+
 ## Start with this
 ```Get-AutomateComputer -Online $False | Compare-AutomateControlStatus``` which will give you a list of Computers that are online in Control and Offline in Automate. You can also run ```Compare-AutomateControlStatus``` on its own which will check all machines in Automate. If you want to return every session comparison between Automate and Control, you can do $Object = Compare-AutomateControlStatus -AllResults
 
