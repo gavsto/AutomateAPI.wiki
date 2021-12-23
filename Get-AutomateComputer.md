@@ -9,7 +9,7 @@ When running any of these commands, to better view the information do something 
 
 `Get-AutomateComputer -ComputerID 1,2,3,4,5` <-- Gets information about multiple computers
 
-`Get-AutomateComputer -AllComputers` <-- Gets all computers, regardless of how many you get
+`Get-AutomateComputer` <-- Gets all computers, regardless of how many you have
 
 ## Basic Searches
 
